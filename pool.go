@@ -15,7 +15,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/hanzoai/sqlite"
+	"hanzo.ai/sqlite"
 )
 
 // ConnectFunc opens a *DB for the given file path.

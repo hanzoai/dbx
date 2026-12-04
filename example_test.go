@@ -3,7 +3,7 @@ package dbx_test
 import (
 	"fmt"
 
-	"github.com/hanzoai/dbx"
+	"hanzo.ai/dbx"
 )
 
 // This example shows how to populate DB data in different ways.
