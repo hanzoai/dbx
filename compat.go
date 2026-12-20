@@ -25,17 +25,17 @@ import (
 //	engine.ID(pk).Update(&user)
 //	engine.ID(pk).Delete(&User{})
 type CompatEngine struct {
-	db         *DB
-	where      string
-	whereArgs  []interface{}
-	orderBy    string
-	limit      int
-	offset     int
-	id         []interface{}
-	useBool    bool
-	allCols    bool
-	mustCols   []string
-	tableName  string
+	db        *DB
+	where     string
+	whereArgs []interface{}
+	orderBy   string
+	limit     int
+	offset    int
+	id        []interface{}
+	useBool   bool
+	allCols   bool
+	mustCols  []string
+	tableName string
 }
 
 // NewCompatEngine creates a xorm-compatible wrapper around a dbx.DB.

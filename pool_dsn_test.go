@@ -3,7 +3,8 @@ package dbx
 import (
 	"database/sql"
 	"path/filepath"
-	"testing")
+	"testing"
+)
 
 // TestSQLiteDSNAppliesThePragmas opens a real file and asks the database what it
 // got. The DSN string is exactly what differs between the two backends — each
